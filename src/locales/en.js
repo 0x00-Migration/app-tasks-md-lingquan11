@@ -1,4 +1,1 @@
-export default {
-  intro: 'Edit index.html and src/main.js; acdev dev reloads the page.',
-  status: 'Language {language} · {time}',
-}
+export default {\n  intro: 'Edit index.html and src/main.js; acdev dev reloads the page.',\n  status: 'Language {language} · {time}',\n}\n
